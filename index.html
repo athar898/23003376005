@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athar Rahim Resume</title>
+    <style>
+        :root {
+            --navy: #2c4464;
+            --text-gray: #4a5568;
+            --border-light: #cbd5e0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f7fafc;
+            margin: 0;
+            padding: 40px 0;
+            color: var(--text-gray);
+        }
+
+        .resume-page {
+            width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Header Section */
+        header {
+            text-align: center;
+        }
+
+        h1 {
+            color: var(--navy);
+            margin: 0;
+            font-size: 36px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .role {
+            color: var(--navy);
+            font-weight: bold;
+            font-size: 18px;
+            margin: 5px 0 15px 0;
+            letter-spacing: 1px;
+        }
+
+        .contact-row {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        /* The signature double border */
+        .header-border {
+            border-top: 4px solid var(--navy);
+            border-bottom: 2px solid var(--navy);
+            height: 3px;
+            margin-bottom: 25px;
+        }
+
+        /* Section Styling */
+        section {
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            color: var(--navy);
+            font-size: 18px;
+            border-bottom: 1px solid var(--border-light);
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        p, li {
+            font-size: 14px;
+            line-height: 1.5;
+            text-align: justify;
+        }
+
+        .project-title {
+            color: var(--navy);
+            font-weight: bold;
+        }
+
+        .experience-title {
+            color: var(--navy);
+            font-weight: bold;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin: 5px 0;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        .project-block {
+            margin-bottom: 15px;
+        }
+
+        .project-desc {
+            margin-left: 20px;
+            display: block;
+        }
+
+        /* Skills Layout */
+        .skills-grid {
+            display: flex;
+            gap: 50px;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+            font-weight: bold;
+            color: var(--navy);
+        }
+
+        .skill-list li::before {
+            content: "• ";
+            padding-right: 8px;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="resume-page">
+    <header>
+        <h1>ATHAR RAHIM</h1>
+        <div class="role">STUDENT</div>
+        <div class="contact-row">
+            <span>sialkot punjab</span>
+            <span>|</span>
+            <span>+92 03368645446|</span>
+            <span>|</span>
+            <span>atharrahim95@gmail.com</span>
+        </div>
+    </header>
+
+    <div class="header-border"></div>
+
+    <section>
+        <h2>PROFILE SUMMARY</h2>
+        <p>
+            BSAI student with knowledge of artificial intelligence, machine learning, and Python. 
+            Experienced in academic projects, applying AI concepts to practical tasks and problem 
+            solving. Eager to build strong practical skills and grow in the field of artificial intelligence.
+        </p>
+    </section>
+
+    <section>
+        <h2>EXPERIENCE</h2>
+        <span class="experience-title">Project experience:</span>
+        <ul>
+            <li>Developed multiple academic projects related to Artificial Intelligence and data analysis.</li>
+            <li>Built a movie recommendation system using Python, Pandas, and correlation techniques.</li>
+            <li>Performed data preprocessing, analysis, and visualization using libraries like NumPy and Matplotlib.</li>
+            <li>Applied problem-solving and analytical skills to design efficient solutions.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>PROJECTS</h2>
+        <div class="project-block">
+            <span class="project-title">• Smart Security Framework :</span>
+            <span class="project-desc">Developed a Smart Security Framework with multi-stage enrollment and facial recognition system.</span>
+        </div>
+        <div class="project-block">
+            <span class="project-title">• Code-base RAG:</span>
+            <span class="project-desc">built a Code-Based RAG system for intelligent code retrieval and response generation.</span>
+        </div>
+        <div class="project-block">
+            <span class="project-title">• Maze game:</span>
+            <span class="project-desc">Developed a maze game in Assembly language with user-controlled navigation and basic game logic.</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>EDUCATION</h2>
+        <span class="experience-title">BSAI</span>
+        <p>University of management of technology UMT</p>
+    </section>
+
+    <section>
+        <h2>SKILLS</h2>
+        <div class="skills-grid">
+            <ul class="skill-list">
+                <li>Python</li>
+                <li>Assembly language</li>
+            </ul>
+            <ul class="skill-list">
+                <li>c, c++</li>
+            </ul>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
